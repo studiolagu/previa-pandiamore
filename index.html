@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pan Di Amore | Padaria Artesanal, Café &amp; Encomendas — Lages, SC</title>
+  <meta name="description" content="Pan Di Amore em Lages, SC. Padaria artesanal com bolos, tortas, café especial, salgados fresquinhos e encomendas com cardápio interativo." />
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER FIXO (GLASSMORPHISM) ================= -->
+  <header class="site-header" id="header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-logo" aria-label="Pan Di Amore - Início">
+        <span class="brand-name">Pan Di Amore</span>
+        <span class="brand-divider" aria-hidden="true">|</span>
+        <span class="brand-location">Lages • SC</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#sobre" class="nav-link">Sobre</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#cardapio" class="nav-link">Cardápio &amp; Encomendas</a></li>
+          <li><a href="#avaliacoes" class="nav-link">Avaliações</a></li>
+          <li><a href="#localizacao" class="nav-link">Localização</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#cardapio" class="btn btn-gold btn-sm">
+          Fazer Encomenda
+        </a>
+
+        <button
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="mobileNav"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+      <ul class="mobile-nav-list">
+        <li><a href="#sobre" class="mobile-nav-link">Sobre &amp; Espaço</a></li>
+        <li><a href="#servicos" class="mobile-nav-link">Serviços</a></li>
+        <li><a href="#cardapio" class="mobile-nav-link">Cardápio &amp; Encomendas</a></li>
+        <li><a href="#avaliacoes" class="mobile-nav-link">Avaliações</a></li>
+        <li><a href="#localizacao" class="mobile-nav-link">Localização</a></li>
+        <li>
+          <a href="#cardapio" class="btn btn-gold btn-full">
+            Montar Encomenda no Cardápio
+          </a>
+        </li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= 1. HERO SECTION EDITORIAL ================= -->
+    <section class="hero section-dark" id="inicio">
+      <div class="hero-ambient-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-content reveal">
+            <div class="editorial-badge">
+              <span class="badge-dot" aria-hidden="true"></span>
+              Padaria Artesanal &amp; Café • Lages - SC
+            </div>
+
+            <h1 class="hero-title">
+              Pães, bolos e cafés feitos com
+              <em>afeto e tradição artesanal</em>.
+            </h1>
+
+            <p class="hero-subtitle">
+              Na Pan Di Amore, cada fornada nasce com ingredientes selecionados,
+              receitas de família e o aroma acolhedor da padaria artesanal na Serra Catarinense.
+            </p>
+
+            <div class="hero-cta-group">
+              <a href="#cardapio" class="btn btn-gold">
+                Montar Encomenda no Cardápio
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </a>
+              <a
+                href="https://wa.me/554932231374?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20Pan%20Di%20Amore."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline"
+              >
+                Falar no WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <!-- Hero Editorial Image Collage (100% leve, sem vídeo) -->
+          <div class="hero-visual reveal delay-2">
+            <div class="hero-collage">
+              <figure class="collage-card collage-main">
+                <img
+                  src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1000&q=85"
+                  alt="Pães artesanais fresquinhos saindo do forno na Pan Di Amore"
+                  loading="eager"
+                />
+                <figcaption class="collage-caption">Fornada Artesanal</figcaption>
+              </figure>
+              <figure class="collage-card collage-top">
+                <img
+                  src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+                  alt="Bolos e tortas confeitados artesanalmente"
+                  loading="eager"
+                />
+                <figcaption class="collage-caption">Bolos &amp; Tortas</figcaption>
+              </figure>
+              <figure class="collage-card collage-bottom">
+                <img
+                  src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85"
+                  alt="Café especial passado na hora"
+                  loading="eager"
+                />
+                <figcaption class="collage-caption">Café Especial</figcaption>
+              </figure>
+            </div>
+          </div>
+        </div>
+
+        <!-- Barra de Métricas / Credenciais -->
+        <div class="metrics-bar">
+          <div class="metric-card reveal delay-1">
+            <span class="metric-value">Nota 5.0</span>
+            <span class="metric-label">Satisfação no Google</span>
+          </div>
+          <div class="metric-card reveal delay-2">
+            <span class="metric-value">100% Artesanal</span>
+            <span class="metric-label">Fornadas frescas todos os dias</span>
+          </div>
+          <div class="metric-card reveal delay-3">
+            <span class="metric-value">Sob Encomenda</span>
+            <span class="metric-label">Monte seu pedido direto no cardápio</span>
+          </div>
+          <div class="metric-card reveal delay-4">
+            <span class="metric-value">Espaço Próprio</span>
+            <span class="metric-label">Ambiente aconchegante em meio à natureza</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. SOBRE & NOSSO ESPAÇO (LIGHT EDITORIAL) ================= -->
+    <section class="about section-light" id="sobre">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media reveal">
+            <div class="about-image-frame">
+              <img
+                src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1000&q=85"
+                alt="Ambiente aconchegante da padaria e café Pan Di Amore em Lages"
+                loading="lazy"
+              />
+            </div>
+            <div class="about-floating-note">
+              <span class="note-kicker">Serra Catarinense</span>
+              <p>O cheirinho de pão quente, café fresco e o carinho de uma verdadeira padaria artesanal.</p>
+            </div>
+          </div>
+
+          <div class="about-content reveal delay-1">
+            <span class="section-eyebrow">Sobre &amp; Nosso Espaço</span>
+            <h2 class="section-title">
+              A união entre o <em>sabor caseiro autêntico</em> e o cuidado artesanal em cada receita.
+            </h2>
+            <p class="section-lead">
+              Na <strong>Pan Di Amore</strong>, cada detalhe é pensado para tornar o seu dia mais gostoso.
+              Em Lages, preparamos diariamente pães de fermentação cuidadosa, bolos fofinhos, tortas confeitadas,
+              salgados quentinhos e cafés especiais — perfeitos para saborear aqui ou levar para casa.
+            </p>
+
+            <div class="about-highlights">
+              <article class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">✦</div>
+                <div>
+                  <h3>Padaria &amp; Café em Meio à Natureza</h3>
+                  <p>
+                    Um espaço acolhedor em Lages, cercado pelo verde e elogiado pelos clientes pela tranquilidade —
+                    ideal para um café da manhã sem pressa ou um café da tarde especial.
+                  </p>
+                </div>
+              </article>
+
+              <article class="highlight-card">
+                <div class="highlight-icon" aria-hidden="true">❖</div>
+                <div>
+                  <h3>Encomendas com Praticidade</h3>
+                  <p>
+                    Escolha bolos, tortas, salgados e pães direto no nosso cardápio online, confira os valores na hora
+                    e envie sua encomenda pronta pelo WhatsApp.
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <a href="#cardapio" class="btn btn-dark">
+              Ver Cardápio &amp; Valores
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. NOSSOS SERVIÇOS (DARK EDITORIAL) ================= -->
+    <section class="services section-dark" id="servicos">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Nossos Serviços</span>
+          <h2 class="section-title">
+            O melhor da nossa <em>padaria artesanal</em>
+          </h2>
+          <p class="section-subtitle">
+            Do café da manhã quentinho às encomendas para reunir a família em casa,
+            tudo feito com ingredientes selecionados e muito carinho.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Card 01 -->
+          <article class="service-card reveal delay-1">
+            <div class="service-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85"
+                alt="Bolos e tortas artesanais da Pan Di Amore"
+                loading="lazy"
+              />
+              <span class="service-tag">01</span>
+            </div>
+            <div class="service-body">
+              <h3>Bolos &amp; Tortas</h3>
+              <p>
+                Bolos caseiros macios, tortas confeitadas, cucas serranas e sobremesas artesanais
+                preparadas com recheios generosos e acabamento impecável.
+              </p>
+              <a href="#cardapio" class="service-link" data-jump-filter="bolos">
+                Ver bolos e tortas no cardápio <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 02 -->
+          <article class="service-card reveal delay-2">
+            <div class="service-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=85"
+                alt="Café especial e pães fresquinhos"
+                loading="lazy"
+              />
+              <span class="service-tag">02</span>
+            </div>
+            <div class="service-body">
+              <h3>Café</h3>
+              <p>
+                Cafés especiais moídos na hora, cappuccinos cremosos, chocolates quentes e pães artesanais
+                para aproveitar no nosso espaço aconchegante em Lages.
+              </p>
+              <a href="#cardapio" class="service-link" data-jump-filter="cafe">
+                Ver opções de café e pães <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 03 -->
+          <article class="service-card reveal delay-3">
+            <div class="service-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=800&q=85"
+                alt="Salgados artesanais assados e fritos"
+                loading="lazy"
+              />
+              <span class="service-tag">03</span>
+            </div>
+            <div class="service-body">
+              <h3>Salgados</h3>
+              <p>
+                Pães de queijo, empadas, folhados, esfihas e centos de salgados fresquinhos feitos
+                com massa leve e recheios bem temperados.
+              </p>
+              <a href="#cardapio" class="service-link" data-jump-filter="salgados">
+                Ver salgados no cardápio <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Card 04 -->
+          <article class="service-card service-card-featured reveal delay-4">
+            <div class="service-image-wrap">
+              <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=85"
+                alt="Encomendas frescas da padaria Pan Di Amore"
+                loading="lazy"
+              />
+              <span class="service-tag">04</span>
+            </div>
+            <div class="service-body">
+              <h3>Encomendas</h3>
+              <p>
+                Monte sua encomenda do seu jeito! Acesse nosso cardápio abaixo, selecione os itens desejados
+                com os valores já calculados e envie o pedido direto para o nosso WhatsApp.
+              </p>
+              <a href="#cardapio" class="btn btn-gold btn-sm service-cta-btn" data-jump-filter="all">
+                Ir ao Cardápio e Selecionar Itens →
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. CARDÁPIO & ENCOMENDAS INTERATIVO (LIGHT EDITORIAL) ================= -->
+    <section class="menu-section section-light" id="cardapio">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="section-eyebrow">Cardápio &amp; Encomendas</span>
+          <h2 class="section-title">
+            Escolha seus favoritos e <em>monte seu pedido</em>
+          </h2>
+          <p class="section-subtitle">
+            Selecione as quantidades abaixo para ver o valor total na hora e enviar sua encomenda
+            prontinha pelo WhatsApp.
+          </p>
+        </div>
+
+        <!-- Filtros de Categoria -->
+        <div class="menu-filters reveal" role="tablist" aria-label="Filtrar cardápio">
+          <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+          <button class="filter-btn" data-filter="bolos" role="tab" aria-selected="false">Bolos &amp; Tortas</button>
+          <button class="filter-btn" data-filter="cafe" role="tab" aria-selected="false">Café &amp; Pães</button>
+          <button class="filter-btn" data-filter="salgados" role="tab" aria-selected="false">Salgados</button>
+        </div>
+
+        <!-- Cards Estilo Menu Gastronômico com Seleção & Valores -->
+        <div class="menu-grid" id="menuGrid">
+          <!-- Bolos & Tortas -->
+          <article class="menu-card reveal" data-category="bolos" data-id="torta-morango" data-name="Torta Confeitada de Morango c/ Nata (Kg)" data-price="89.00" data-unit="kg">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=700&q=85"
+                alt="Torta confeitada de morango com nata"
+                loading="lazy"
+              />
+              <span class="menu-pill">Bolos &amp; Tortas</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Torta de Morango c/ Nata</h3>
+                <span class="menu-price">R$ 89,00 <small>/kg</small></span>
+              </div>
+              <p>Pão de ló fofinho, creme de nata fresca batida na hora e morangos selecionados.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bolos" data-id="bolo-chocolate" data-name="Bolo Brigadeiro Belga (Kg)" data-price="84.00" data-unit="kg">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=700&q=85"
+                alt="Bolo de chocolate com brigadeiro belga"
+                loading="lazy"
+              />
+              <span class="menu-pill">Bolos &amp; Tortas</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Bolo Brigadeiro Belga</h3>
+                <span class="menu-price">R$ 84,00 <small>/kg</small></span>
+              </div>
+              <p>Massa úmida de cacau 50% com duas camadas de brigadeiro cremoso e raspas de chocolate.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="bolos" data-id="cuca-serrana" data-name="Cuca Artesanal da Serra (Unid.)" data-price="38.00" data-unit="unid.">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1606890737304-57a1ca8a5b62?auto=format&fit=crop&w=700&q=85"
+                alt="Cuca artesanal com farofa crocante"
+                loading="lazy"
+              />
+              <span class="menu-pill">Bolos &amp; Tortas</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cuca Artesanal da Serra</h3>
+                <span class="menu-price">R$ 38,00 <small>/unid.</small></span>
+              </div>
+              <p>Massa macia tradicional com farofa crocante de canela. Sabores: banana, doce de leite ou uva.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Café & Pães -->
+          <article class="menu-card reveal" data-category="cafe" data-id="pao-fermentacao" data-name="Pão Artesanal de Fermentação Natural (Unid.)" data-price="26.00" data-unit="unid.">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"
+                alt="Pão artesanal de fermentação natural"
+                loading="lazy"
+              />
+              <span class="menu-pill">Café &amp; Pães</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Pão de Fermentação Natural</h3>
+                <span class="menu-price">R$ 26,00 <small>/unid.</small></span>
+              </div>
+              <p>Casca crocante e miolo alveolado, assado em forno de lastro todos os dias pela manhã.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="cafe" data-id="combo-cafe" data-name="Cesta Café da Tarde Pan Di Amore" data-price="95.00" data-unit="cesta">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85"
+                alt="Cesta de café da tarde com pães, bolo e café"
+                loading="lazy"
+              />
+              <span class="menu-pill">Café &amp; Pães</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cesta Café da Tarde</h3>
+                <span class="menu-price">R$ 95,00 <small>/cesta</small></span>
+              </div>
+              <p>Pão artesanal, mini bolo caseiro, porção de pães de queijo, geleia da casa e café especial.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="cafe" data-id="cappuccino-casa" data-name="Cappuccino Cremoso da Casa" data-price="14.00" data-unit="unid.">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=700&q=85"
+                alt="Cappuccino cremoso servido na padaria"
+                loading="lazy"
+              />
+              <span class="menu-pill">Café &amp; Pães</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cappuccino Cremoso</h3>
+                <span class="menu-price">R$ 14,00 <small>/unid.</small></span>
+              </div>
+              <p>Espresso selecionado, leite vaporizado aveludado e toque de chocolate meio amargo com canela.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Salgados -->
+          <article class="menu-card reveal" data-category="salgados" data-id="cento-salgados" data-name="Cento de Salgados Variados (100 unid.)" data-price="115.00" data-unit="cento">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=85"
+                alt="Cento de salgados artesanais variados"
+                loading="lazy"
+              />
+              <span class="menu-pill">Salgados</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Cento de Salgados Variados</h3>
+                <span class="menu-price">R$ 115,00 <small>/cento</small></span>
+              </div>
+              <p>Mix de coxinha de frango, risoles, bolinha de queijo, empadinha e folhados assados na hora.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="salgados" data-id="empadão-frango" data-name="Empadão Cremoso de Frango (Kg)" data-price="68.00" data-unit="kg">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?auto=format&fit=crop&w=700&q=85"
+                alt="Empadão artesanal de frango cremoso"
+                loading="lazy"
+              />
+              <span class="menu-pill">Salgados</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Empadão de Frango Cremoso</h3>
+                <span class="menu-price">R$ 68,00 <small>/kg</small></span>
+              </div>
+              <p>Massa podre que derrete na boca com recheio generoso de frango desfiado e requeijão cremoso.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="salgados" data-id="pao-de-queijo" data-name="Pão de Queijo Artesanal (500g)" data-price="28.00" data-unit="500g">
+            <div class="menu-card-img">
+              <img
+                src="https://images.unsplash.com/photo-1598373182133-52452f7691ef?auto=format&fit=crop&w=700&q=85"
+                alt="Pão de queijo artesanal quentinho"
+                loading="lazy"
+              />
+              <span class="menu-pill">Salgados</span>
+            </div>
+            <div class="menu-card-body">
+              <div class="menu-card-top">
+                <h3>Pão de Queijo Artesanal</h3>
+                <span class="menu-price">R$ 28,00 <small>/500g</small></span>
+              </div>
+              <p>Feito com queijo curado da Serra, casquinha dourada e interior super macio.</p>
+              <div class="menu-card-action">
+                <button type="button" class="add-item-btn">+ Adicionar</button>
+                <div class="qty-control" aria-label="Quantidade">
+                  <button type="button" class="qty-btn qty-minus" aria-label="Remover 1">−</button>
+                  <span class="qty-value">0</span>
+                  <button type="button" class="qty-btn qty-plus" aria-label="Adicionar 1">+</button>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <!-- Carrossel Horizontal Interativo de Galeria com Lightbox -->
+        <div class="gallery-block reveal">
+          <div class="gallery-header">
+            <div>
+              <span class="section-eyebrow">Galeria Pan Di Amore</span>
+              <h3 class="gallery-title">Saindo do forno todos os dias</h3>
+            </div>
+            <div class="carousel-controls">
+              <button class="carousel-btn" id="carouselPrev" aria-label="Foto anterior">←</button>
+              <button class="carousel-btn" id="carouselNext" aria-label="Próxima foto">→</button>
+            </div>
+          </div>
+
+          <div class="carousel-track" id="carouselTrack" tabindex="0" aria-label="Galeria de fotos da Pan Di Amore">
+            <figure class="carousel-item" data-caption="Pães artesanais fresquinhos de fermentação natural">
+              <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=85" alt="Pães artesanais fresquinhos" loading="lazy" />
+              <span class="zoom-hint">Ampliar</span>
+            </figure>
+            <figure class="carousel-item" data-caption="Bolos e tortas confeitadas sob encomenda">
+              <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Bolos e tortas confeitadas" loading="lazy" />
+              <span class="zoom-hint">Ampliar</span>
+            </figure>
+            <figure class="carousel-item" data-caption="Café especial passado na hora no nosso espaço">
+              <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=85" alt="Café especial passado na hora" loading="lazy" />
+              <span class="zoom-hint">Ampliar</span>
+            </figure>
+            <figure class="carousel-item" data-caption="Ambiente acolhedor cercado pela natureza em Lages">
+              <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=85" alt="Ambiente acolhedor da padaria" loading="lazy" />
+              <span class="zoom-hint">Ampliar</span>
+            </figure>
+            <figure class="carousel-item" data-caption="Tortas finas e sobremesas artesanais">
+              <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?auto=format&fit=crop&w=900&q=85" alt="Tortas finas e sobremesas artesanais" loading="lazy" />
+              <span class="zoom-hint">Ampliar</span>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. AVALIAÇÕES REAIS DE CLIENTES (DARK EDITORIAL) ================= -->
+    <section class="reviews section-dark" id="avaliacoes">
+      <div class="container">
+        <div class="section-header center reveal">
+          <div class="google-badge">
+            <span class="google-stars" aria-label="5 de 5 estrelas">★★★★★</span>
+            <span><strong>5.0</strong> • Avaliações Verificadas no Google</span>
+          </div>
+          <h2 class="section-title">
+            O que dizem quem já <em>nos visitou</em>
+          </h2>
+          <p class="section-subtitle">
+            O carinho dos clientes de Lages e região é o melhor ingrediente da nossa padaria.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal delay-1">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p class="review-text">
+              "Ambiente maravilhoso e super aconchegante em meio à natureza. Os pães e bolos têm aquele
+              sabor caseiro feito com carinho e o café é delicioso. Atendimento nota 10!"
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">M</div>
+              <div>
+                <strong>Mariana S.</strong>
+                <span>Avaliação no Google • Lages, SC</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal delay-2">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p class="review-text">
+              "Encomendamos torta e salgados para o café de domingo em família e estava tudo impecável.
+              Fresco, muito bem recheado e entregue no horário combinado."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">R</div>
+              <div>
+                <strong>Rafael C.</strong>
+                <span>Avaliação no Google • Lages, SC</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card reveal delay-3">
+            <div class="review-stars" aria-hidden="true">★★★★★</div>
+            <p class="review-text">
+              "A melhor padaria artesanal de Lages! A cuca e o pão de queijo são viciantes.
+              Sempre passamos lá para tomar um cappuccino à tarde."
+            </p>
+            <div class="review-author">
+              <div class="author-avatar">C</div>
+              <div>
+                <strong>Camila F.</strong>
+                <span>Avaliação no Google • Serra Catarinense</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. LOCALIZAÇÃO & CONTATO (LIGHT EDITORIAL) ================= -->
+    <section class="location section-light" id="localizacao">
+      <div class="container">
+        <div class="location-grid">
+          <div class="location-card reveal">
+            <span class="section-eyebrow">Localização &amp; Contato</span>
+            <h2 class="section-title">
+              Venha nos visitar em <em>Lages</em>
+            </h2>
+            <p class="location-intro">
+              Passe para tomar um café fresquinho no nosso espaço ou faça sua encomenda de bolos,
+              tortas e salgados pelo WhatsApp.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <span class="contact-label">Endereço</span>
+                <p>Rua XV de Novembro, 379<br />Lages - SC, CEP 88523-010</p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Telefone &amp; WhatsApp</span>
+                <p>
+                  <a href="https://wa.me/554932231374" target="_blank" rel="noopener noreferrer" class="contact-link">
+                    (49) 3223-1374
+                  </a>
+                </p>
+              </div>
+              <div class="contact-item">
+                <span class="contact-label">Atendimento</span>
+                <p>Padaria artesanal, cafeteria e encomendas sob medida.</p>
+              </div>
+            </div>
+
+            <div class="location-actions">
+              <a
+                href="https://wa.me/554932231374?text=Ol%C3%A1!%20Gostaria%20de%20falar%20com%20a%20Pan%20Di%20Amore."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-gold"
+              >
+                Chamar no WhatsApp
+              </a>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Rua+XV+de+Novembro,+379,+Lages+-+SC,+88523-010"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline-dark"
+              >
+                Abrir no Google Maps
+              </a>
+            </div>
+          </div>
+
+          <div class="map-wrapper reveal delay-1">
+            <iframe
+              title="Mapa da Pan Di Amore em Lages - SC"
+              src="https://www.google.com/maps?q=Rua+XV+de+Novembro,+379,+Lages+-+SC,+88523-010&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer section-dark">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#inicio" class="brand-logo">
+          <span class="brand-name">Pan Di Amore</span>
+          <span class="brand-divider">|</span>
+          <span class="brand-location">Lages • SC</span>
+        </a>
+        <p>Padaria artesanal, café especial, bolos, tortas, salgados e encomendas em Lages, SC.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#avaliacoes">Avaliações</a>
+        <a href="#localizacao">Localização</a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© <span id="currentYear"></span> Pan Di Amore — Rua XV de Novembro, 379, Lages - SC. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= BARRA FLUTUANTE DE ENCOMENDA (SACOLA) ================= -->
+  <div class="order-bar" id="orderBar" aria-live="polite" aria-hidden="true">
+    <div class="container order-bar-inner">
+      <div class="order-summary">
+        <span class="order-badge" id="orderCount">0 itens</span>
+        <div class="order-total-wrap">
+          <span class="order-total-label">Total estimado</span>
+          <strong class="order-total-value" id="orderTotal">R$ 0,00</strong>
+        </div>
+      </div>
+      <div class="order-bar-actions">
+        <button type="button" class="order-clear-btn" id="orderClearBtn">Limpar</button>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm" id="orderWhatsAppBtn">
+          Enviar Encomenda no WhatsApp →
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visualização ampliada da foto">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Fechar imagem">×</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- ================= BOTÃO FLUTUANTE WHATSAPP ================= -->
+  <a
+    href="https://wa.me/554932231374?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Pan%20Di%20Amore%20e%20gostaria%20de%20fazer%20um%20pedido."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="whatsapp-float"
+    id="whatsappFloat"
+    aria-label="Falar com a Pan Di Amore no WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" fill="currentColor" aria-hidden="true">
+      <path d="M16.004 3C8.834 3 3 8.832 3 16c0 2.52.725 4.977 2.094 7.094L3.7 28.3l5.35-1.367A12.94 12.94 0 0 0 16.004 29C23.172 29 29 23.168 29 16S23.172 3 16.004 3zm0 23.62c-2.16 0-4.273-.582-6.115-1.682l-.438-.26-3.175.812.847-3.095-.285-.454A10.57 10.57 0 0 1 5.38 16c0-5.857 4.766-10.62 10.624-10.62 5.856 0 10.62 4.763 10.62 10.62 0 5.856-4.764 10.62-10.62 10.62zm5.826-7.953c-.32-.16-1.89-.932-2.182-1.038-.293-.107-.506-.16-.72.16-.213.32-.825 1.038-1.012 1.251-.186.213-.373.24-.692.08-.32-.16-1.348-.497-2.568-1.584-.95-.847-1.59-1.893-1.776-2.213-.186-.32-.02-.493.14-.652.144-.143.32-.373.48-.56.16-.186.213-.32.32-.533.106-.213.053-.4-.027-.56-.08-.16-.72-1.733-.986-2.373-.26-.623-.523-.538-.72-.548h-.613c-.213 0-.56.08-.853.4-.293.32-1.12 1.093-1.12 2.666 0 1.572 1.146 3.092 1.306 3.305.16.213 2.256 3.445 5.465 4.83.763.33 1.358.526 1.823.673.766.244 1.463.21 2.014.127.614-.092 1.89-.773 2.156-1.52.266-.746.266-1.386.186-1.52-.08-.133-.293-.213-.613-.373z" />
+    </svg>
+    <span class="whatsapp-tooltip">WhatsApp</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
